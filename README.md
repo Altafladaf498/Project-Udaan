@@ -1,10 +1,10 @@
 # Project Udaan - Day 01 
 
-# Student Marks Analyzer 🐍
+# Student Marks Analyzer 
 
 A Python-based console application that analyzes student marks and generates a performance report.
 
-## 📌 Features
+## Features
 
 - Accepts marks for 5 subjects.
 - Calculates total marks and percentage.
@@ -13,13 +13,13 @@ A Python-based console application that analyzes student marks and generates a p
 - Validates marks between 0 and 100.
 - Handles invalid inputs using exception handling.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python 3
 - VS Code
 - Git & GitHub
 
-## 🚀 How to Run
+## How to Run
 
 1. Clone this repository:
    ```bash
@@ -33,7 +33,7 @@ A Python-based console application that analyzes student marks and generates a p
    python student_marks_analyzer.py
    ```
 
-## 📚 Concepts Practiced
+## Concepts Practiced
 
 - Variables and Data Types
 - Lists and Loops
@@ -42,11 +42,11 @@ A Python-based console application that analyzes student marks and generates a p
 - Input Validation
 - Exception Handling
 
-## 🎯 Project Purpose
+## Project Purpose
 
 This project was developed as part of **Project Udaan**, a hands-on learning journey focused on improving Python programming and practical development skills.
 
-## 👨‍💻 Author
+## Author
 
 **Altaaf**
 
