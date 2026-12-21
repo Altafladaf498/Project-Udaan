@@ -1,4 +1,4 @@
-# Project Udaan - Day 01 
+# Project Udaan - Project 01 
 
 # Student Marks Analyzer 
 
