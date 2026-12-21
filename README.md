@@ -1,4 +1,4 @@
-# Project Udaan — Day 02
+# Project Udaan — Project 02
 
 This folder contains the Student Management Database project built with PostgreSQL and SQL.
 
