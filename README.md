@@ -8,9 +8,12 @@ I am a B.Sc. Computer Science student learning data engineering through daily pr
 | --- | --- |
 | [Day 01](Day-01/) | Student Marks Analyzer using Python |
 | [Day 02](Day-02/) | Student Management Database using PostgreSQL |
+| [Day 03](Day-03/) | Foreign keys and SQL practice |
+| [Day 04](Day-04/) | SQL revision and file handling |
 | [Day 05](Day-05/) | SQL constraints and query practice |
+| [Day 06](Day-06/) | SQL transactions and data safety |
 
-Each folder has its own README and project files. I will add more days as I complete the work.
+Each folder has its own README with project files or practice notes. I will add more days as I complete the work.
 
 ## Tools
 
