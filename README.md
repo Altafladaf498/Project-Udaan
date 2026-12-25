@@ -12,6 +12,7 @@ I am a B.Sc. Computer Science student learning data engineering through daily pr
 | [Day 04](Day-04/) | SQL revision and file handling |
 | [Day 05](Day-05/) | SQL constraints and query practice |
 | [Day 06](Day-06/) | SQL transactions and data safety |
+| [Day 07](Day-07/) | SQL JOIN practice |
 
 Each folder has its own README with project files or practice notes. I will add more days as I complete the work.
 
