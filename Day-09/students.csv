@@ -8,4 +8,8 @@ student_id,name,course_id,marks
 7,Neha,101,
 8,Rohan,103,abc
 9,Zoya,102,0
+<<<<<<< HEAD
 10,Arjun,101,100
+=======
+10,Arjun,101,100
+>>>>>>> 4b7b4e7 (Day-11 Completed)

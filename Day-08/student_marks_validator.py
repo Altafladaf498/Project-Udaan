@@ -1,4 +1,5 @@
 marks = ["85", " 90 ", "abc", "", "105", "-5", "100", "   ", "78", "0", "95", "8 5"]
+#marks = ["0", "100", "-1", "101", ""]
 
 def validate_marks(mark):
     mark = mark.strip()
