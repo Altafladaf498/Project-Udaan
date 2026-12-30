@@ -1,0 +1,14 @@
+{
+    "students": [
+        {"student_id": 1, "name": "Altaf", "marks": 85},
+        {"student_id": 2, "name": "Alex", "marks": 92},
+        {"student_id": 3, "name": "Suhani", "marks": 95},
+        {"student_id": 4, "name": "Rahul", "marks": null},
+        {"student_id": 5, "name": "Zoya", "marks": 0},
+        {"student_id": 6, "name": "Aarav"},
+        {"student_id": 7, "name": "Neha", "marks": 105},
+        {"student_id": 8, "name": "Rohan", "marks": "abc"},
+        {"student_id": 9, "name": "Sara", "marks": -5},
+        {"student_id": 10, "name": "Arjun", "marks": 100}
+    ]
+}
